@@ -1,0 +1,8 @@
+[Unit]
+Description=Power profile telemetry sampler
+
+[Service]
+Type=oneshot
+WorkingDirectory=@PROJECT_ROOT@
+Environment=PYTHONPATH=@SRC_ROOT@
+ExecStart=@PYTHON@ -m power_profile sample-once --source daemon
